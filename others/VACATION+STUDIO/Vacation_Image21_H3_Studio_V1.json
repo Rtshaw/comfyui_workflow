@@ -1,0 +1,2790 @@
+{
+  "id": "6bf75a00-89f6-4d88-882e-5e6426109b4c",
+  "revision": 0,
+  "last_node_id": 2461,
+  "last_link_id": 61,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "VacationStudioPanel",
+      "pos": [
+        0,
+        0
+      ],
+      "size": [
+        1320,
+        1580
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "preview_width",
+          "type": "INT",
+          "links": [
+            45
+          ]
+        },
+        {
+          "name": "preview_height",
+          "type": "INT",
+          "links": [
+            47
+          ]
+        },
+        {
+          "name": "preview_frames",
+          "type": "INT",
+          "links": [
+            49
+          ]
+        },
+        {
+          "name": "preview_seed",
+          "type": "INT",
+          "links": [
+            51
+          ]
+        },
+        {
+          "name": "native_width",
+          "type": "INT",
+          "links": [
+            46
+          ]
+        },
+        {
+          "name": "native_height",
+          "type": "INT",
+          "links": [
+            48
+          ]
+        },
+        {
+          "name": "native_frames",
+          "type": "INT",
+          "links": [
+            50
+          ]
+        },
+        {
+          "name": "native_seed",
+          "type": "INT",
+          "links": [
+            52
+          ]
+        }
+      ],
+      "widgets_values": [
+        "416×256",
+        "16:9",
+        5,
+        20,
+        false,
+        "1280×736",
+        "16:9",
+        5,
+        20,
+        false,
+        1086852921214826,
+        42,
+        true,
+        false,
+        false,
+        false,
+        "image",
+        true
+      ],
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "VacationStudioPanel",
+        "studioRole": "panel",
+        "studioVersion": 1,
+        "studioTurbo": {
+          "steps": 4,
+          "sampler": "euler",
+          "scheduler": "simple"
+        }
+      },
+      "title": "成叔 Vacation｜Image 2.1 × H3 图影工作台",
+      "color": "#254b60",
+      "bgcolor": "#101823"
+    },
+    {
+      "id": 138,
+      "type": "PrimitiveStringMultiline",
+      "pos": [
+        0,
+        2500
+      ],
+      "size": [
+        1660,
+        280
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 1,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "links": [
+            16,
+            17
+          ]
+        }
+      ],
+      "title": "视频提示词｜与控制台同步，无需重复填写",
+      "properties": {
+        "Node name for S&R": "PrimitiveStringMultiline",
+        "studioRole": "prompt"
+      },
+      "widgets_values": [
+        ""
+      ],
+      "color": "#304157",
+      "bgcolor": "#1b2635"
+    },
+    {
+      "id": 137,
+      "type": "LoadImage",
+      "pos": [
+        0,
+        2820
+      ],
+      "size": [
+        360,
+        400
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 2,
+      "mode": 2,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            18,
+            19
+          ]
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LoadImage",
+        "studioRole": "image1"
+      },
+      "widgets_values": [
+        "",
+        "image"
+      ],
+      "title": "参考图上传位1｜与工作台同步",
+      "color": "#245544",
+      "bgcolor": "#162d26"
+    },
+    {
+      "id": 143,
+      "type": "LoadImage",
+      "pos": [
+        400,
+        2820
+      ],
+      "size": [
+        360,
+        400
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 3,
+      "mode": 2,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": []
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LoadImage",
+        "studioRole": "image2"
+      },
+      "widgets_values": [
+        "",
+        "image"
+      ],
+      "title": "参考图上传位2｜与工作台同步",
+      "color": "#245544",
+      "bgcolor": "#162d26"
+    },
+    {
+      "id": 139,
+      "type": "LoadImage",
+      "pos": [
+        800,
+        2820
+      ],
+      "size": [
+        360,
+        400
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 4,
+      "mode": 2,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": []
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LoadImage",
+        "studioRole": "image3"
+      },
+      "widgets_values": [
+        "",
+        "image"
+      ],
+      "title": "参考图上传位3｜与工作台同步",
+      "color": "#245544",
+      "bgcolor": "#162d26"
+    },
+    {
+      "id": 146,
+      "type": "LoadImage",
+      "pos": [
+        1200,
+        2820
+      ],
+      "size": [
+        360,
+        400
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 5,
+      "mode": 2,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": []
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LoadImage",
+        "studioRole": "image4"
+      },
+      "widgets_values": [
+        "",
+        "image"
+      ],
+      "title": "参考图上传位4｜与工作台同步",
+      "color": "#245544",
+      "bgcolor": "#162d26"
+    },
+    {
+      "id": 127,
+      "type": "UNETLoader",
+      "pos": [
+        0,
+        3900
+      ],
+      "size": [
+        410,
+        140
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 6,
+      "mode": 2,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            1
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "UNETLoader",
+        "studioRole": "model",
+        "studioFamily": "video"
+      },
+      "widgets_values": [
+        "minimax_h3_hybrid_fl2va_ref2va_b25-49-int8.safetensors",
+        "default"
+      ],
+      "title": "H3模型｜保留你的Hybrid选择",
+      "color": "#304157",
+      "bgcolor": "#1b2635"
+    },
+    {
+      "id": 128,
+      "type": "CLIPLoader",
+      "pos": [
+        480,
+        3900
+      ],
+      "size": [
+        410,
+        140
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 7,
+      "mode": 2,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "links": [
+            10,
+            11
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "CLIPLoader",
+        "studioRole": "clip",
+        "studioFamily": "video"
+      },
+      "widgets_values": [
+        "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "minimax",
+        "default"
+      ],
+      "title": "H3文本编码器",
+      "color": "#304157",
+      "bgcolor": "#1b2635"
+    },
+    {
+      "id": 119,
+      "type": "VAELoader",
+      "pos": [
+        960,
+        3900
+      ],
+      "size": [
+        410,
+        140
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 8,
+      "mode": 2,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "links": [
+            12,
+            13,
+            34,
+            35
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VAELoader",
+        "studioRole": "vae",
+        "studioFamily": "video"
+      },
+      "widgets_values": [
+        "minimax_h3_video_vae_fp16.safetensors"
+      ],
+      "title": "视频VAE｜保留你的FP16",
+      "color": "#304157",
+      "bgcolor": "#1b2635"
+    },
+    {
+      "id": 120,
+      "type": "VAELoader",
+      "pos": [
+        1320,
+        3900
+      ],
+      "size": [
+        410,
+        140
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 9,
+      "mode": 2,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "links": [
+            14,
+            15,
+            38,
+            39
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VAELoader",
+        "studioRole": "audio",
+        "studioFamily": "video"
+      },
+      "widgets_values": [
+        "minimax_h3_audio_vae_fp32.safetensors"
+      ],
+      "title": "音频VAE",
+      "color": "#304157",
+      "bgcolor": "#1b2635"
+    },
+    {
+      "id": 136,
+      "type": "MiniMaxH3ReferenceToVideo",
+      "pos": [
+        0,
+        4480
+      ],
+      "size": [
+        420,
+        440
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 10,
+      "mode": 2,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 10
+        },
+        {
+          "name": "vae",
+          "shape": 7,
+          "type": "VAE",
+          "link": 12
+        },
+        {
+          "name": "audio_vae",
+          "shape": 7,
+          "type": "VAE",
+          "link": 14
+        },
+        {
+          "label": "ref_image_0",
+          "name": "ref_images.ref_image_0",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 18
+        },
+        {
+          "name": "ref_images.ref_image_1",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "ref_images.ref_image_2",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "prompt",
+          "type": "STRING",
+          "widget": {
+            "name": "prompt"
+          },
+          "link": 16
+        },
+        {
+          "name": "width",
+          "type": "INT",
+          "widget": {
+            "name": "width"
+          },
+          "link": 45
+        },
+        {
+          "name": "height",
+          "type": "INT",
+          "widget": {
+            "name": "height"
+          },
+          "link": 47
+        },
+        {
+          "name": "length",
+          "type": "INT",
+          "widget": {
+            "name": "length"
+          },
+          "link": 49
+        },
+        {
+          "name": "ref_images.ref_image_3",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "links": [
+            20
+          ]
+        },
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            30
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "MiniMaxH3ReferenceToVideo",
+        "studioRole": "condition",
+        "studioStage": "preview"
+      },
+      "widgets_values": [
+        "",
+        1344,
+        768,
+        124,
+        "match"
+      ],
+      "title": "多图参考条件｜尺寸由控制台连线输入",
+      "color": "#244458",
+      "bgcolor": "#182630"
+    },
+    {
+      "id": 129,
+      "type": "RandomNoise",
+      "pos": [
+        460,
+        4480
+      ],
+      "size": [
+        400,
+        100
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 11,
+      "mode": 2,
+      "inputs": [
+        {
+          "name": "noise_seed",
+          "type": "INT",
+          "widget": {
+            "name": "noise_seed"
+          },
+          "link": 51
+        }
+      ],
+      "outputs": [
+        {
+          "name": "NOISE",
+          "type": "NOISE",
+          "links": [
+            22
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "RandomNoise",
+        "studioRole": "seed",
+        "studioStage": "preview"
+      },
+      "widgets_values": [
+        1086852921214826,
+        "fixed"
+      ],
+      "title": "共用种子｜由工作台控制",
+      "color": "#244458",
+      "bgcolor": "#182630"
+    },
+    {
+      "id": 126,
+      "type": "BasicGuider",
+      "pos": [
+        460,
+        4640
+      ],
+      "size": [
+        400,
+        100
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 12,
+      "mode": 2,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 6
+        },
+        {
+          "name": "conditioning",
+          "type": "CONDITIONING",
+          "link": 20
+        }
+      ],
+      "outputs": [
+        {
+          "name": "GUIDER",
+          "type": "GUIDER",
+          "links": [
+            24
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "BasicGuider",
+        "studioStage": "preview"
+      },
+      "color": "#244458",
+      "bgcolor": "#182630"
+    },
+    {
+      "id": 124,
+      "type": "BasicScheduler",
+      "pos": [
+        800,
+        4480
+      ],
+      "size": [
+        400,
+        150
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 13,
+      "mode": 2,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 8
+        }
+      ],
+      "outputs": [
+        {
+          "name": "SIGMAS",
+          "type": "SIGMAS",
+          "links": [
+            28
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "BasicScheduler",
+        "studioRole": "preview_schedule",
+        "studioStage": "preview"
+      },
+      "widgets_values": [
+        "simple",
+        20,
+        1
+      ],
+      "color": "#244458",
+      "bgcolor": "#182630"
+    },
+    {
+      "id": 123,
+      "type": "KSamplerSelect",
+      "pos": [
+        800,
+        4670
+      ],
+      "size": [
+        400,
+        80
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 14,
+      "mode": 2,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "SAMPLER",
+          "type": "SAMPLER",
+          "links": [
+            26
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "KSamplerSelect",
+        "studioRole": "preview_sampler",
+        "studioStage": "preview"
+      },
+      "widgets_values": [
+        "res_multistep"
+      ],
+      "color": "#244458",
+      "bgcolor": "#182630"
+    },
+    {
+      "id": 125,
+      "type": "SamplerCustomAdvanced",
+      "pos": [
+        1120,
+        4480
+      ],
+      "size": [
+        400,
+        200
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 15,
+      "mode": 2,
+      "inputs": [
+        {
+          "name": "noise",
+          "type": "NOISE",
+          "link": 22
+        },
+        {
+          "name": "guider",
+          "type": "GUIDER",
+          "link": 24
+        },
+        {
+          "name": "sampler",
+          "type": "SAMPLER",
+          "link": 26
+        },
+        {
+          "name": "sigmas",
+          "type": "SIGMAS",
+          "link": 28
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 30
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output",
+          "type": "LATENT",
+          "links": [
+            32,
+            36
+          ]
+        },
+        {
+          "name": "denoised_output",
+          "type": "LATENT",
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "SamplerCustomAdvanced",
+        "studioStage": "preview"
+      },
+      "color": "#244458",
+      "bgcolor": "#182630"
+    },
+    {
+      "id": 220,
+      "type": "VAEDecode",
+      "title": "原生视频解码",
+      "pos": [
+        1470,
+        4480
+      ],
+      "size": [
+        400,
+        210
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 16,
+      "mode": 2,
+      "inputs": [
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": 32
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 34
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            40
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VAEDecode",
+        "studioStage": "preview"
+      },
+      "widgets_values": [],
+      "color": "#244458",
+      "bgcolor": "#182630"
+    },
+    {
+      "id": 121,
+      "type": "VAEDecodeAudio",
+      "pos": [
+        1470,
+        4710
+      ],
+      "size": [
+        400,
+        100
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 17,
+      "mode": 2,
+      "inputs": [
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": 36
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 38
+        }
+      ],
+      "outputs": [
+        {
+          "name": "AUDIO",
+          "type": "AUDIO",
+          "links": [
+            42
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VAEDecodeAudio",
+        "studioStage": "preview"
+      },
+      "color": "#244458",
+      "bgcolor": "#182630"
+    },
+    {
+      "id": 130,
+      "type": "CreateVideo",
+      "pos": [
+        1470,
+        4880
+      ],
+      "size": [
+        400,
+        200
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 18,
+      "mode": 2,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 40
+        },
+        {
+          "name": "audio",
+          "shape": 7,
+          "type": "AUDIO",
+          "link": 42
+        }
+      ],
+      "outputs": [
+        {
+          "name": "VIDEO",
+          "type": "VIDEO",
+          "links": [
+            44
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "CreateVideo",
+        "studioStage": "preview"
+      },
+      "widgets_values": [
+        24,
+        8,
+        "sRGB",
+        "auto",
+        "none"
+      ],
+      "color": "#244458",
+      "bgcolor": "#182630"
+    },
+    {
+      "id": 92,
+      "type": "SaveVideo",
+      "pos": [
+        1370,
+        480
+      ],
+      "size": [
+        520,
+        440
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 19,
+      "mode": 2,
+      "inputs": [
+        {
+          "name": "video",
+          "type": "VIDEO",
+          "link": 44
+        }
+      ],
+      "outputs": [
+        {
+          "name": "video",
+          "type": "VIDEO",
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "SaveVideo",
+        "studioRole": "preview_save",
+        "studioStage": "preview"
+      },
+      "widgets_values": [
+        "VacationStudio/preview",
+        "auto",
+        "auto",
+        "auto"
+      ],
+      "title": "① 低清预览输出",
+      "color": "#244458",
+      "bgcolor": "#182630"
+    },
+    {
+      "id": 509,
+      "type": "SaveVideo",
+      "pos": [
+        1370,
+        970
+      ],
+      "size": [
+        520,
+        440
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 20,
+      "mode": 2,
+      "inputs": [
+        {
+          "name": "video",
+          "type": "VIDEO",
+          "link": 53
+        }
+      ],
+      "outputs": [
+        {
+          "name": "video",
+          "type": "VIDEO",
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "SaveVideo",
+        "studioRole": "native_save",
+        "studioStage": "native"
+      },
+      "widgets_values": [
+        "VacationStudio/native",
+        "auto",
+        "auto",
+        "auto"
+      ],
+      "title": "② 原生高清输出",
+      "color": "#365747",
+      "bgcolor": "#192c25"
+    },
+    {
+      "id": 600,
+      "type": "VacationStudioLora",
+      "pos": [
+        0,
+        4150
+      ],
+      "size": [
+        350,
+        190
+      ],
+      "flags": {},
+      "mode": 2,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            2
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VacationStudioLora",
+        "studioRole": "lora1",
+        "studioFamily": "video"
+      },
+      "widgets_values": [
+        false,
+        "",
+        1,
+        "普通",
+        false
+      ],
+      "title": "LoRA 1｜空白 · 默认关闭",
+      "color": "#514260",
+      "bgcolor": "#211b2c",
+      "order": 21
+    },
+    {
+      "id": 601,
+      "type": "VacationStudioLora",
+      "pos": [
+        355,
+        4150
+      ],
+      "size": [
+        350,
+        190
+      ],
+      "flags": {},
+      "mode": 2,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 2
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            3
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VacationStudioLora",
+        "studioRole": "lora2",
+        "studioFamily": "video"
+      },
+      "widgets_values": [
+        false,
+        "",
+        1,
+        "普通",
+        false
+      ],
+      "title": "LoRA 2｜空白 · 默认关闭",
+      "color": "#514260",
+      "bgcolor": "#211b2c",
+      "order": 22
+    },
+    {
+      "id": 602,
+      "type": "VacationStudioLora",
+      "pos": [
+        710,
+        4150
+      ],
+      "size": [
+        350,
+        190
+      ],
+      "flags": {},
+      "mode": 2,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 3
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            4
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VacationStudioLora",
+        "studioRole": "lora3",
+        "studioFamily": "video"
+      },
+      "widgets_values": [
+        false,
+        "",
+        1,
+        "普通",
+        false
+      ],
+      "title": "LoRA 3｜空白 · 默认关闭",
+      "color": "#514260",
+      "bgcolor": "#211b2c",
+      "order": 23
+    },
+    {
+      "id": 603,
+      "type": "VacationStudioLora",
+      "pos": [
+        1065,
+        4150
+      ],
+      "size": [
+        350,
+        190
+      ],
+      "flags": {},
+      "mode": 2,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            5
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VacationStudioLora",
+        "studioRole": "lora4",
+        "studioFamily": "video"
+      },
+      "widgets_values": [
+        false,
+        "",
+        1,
+        "普通",
+        false
+      ],
+      "title": "LoRA 4｜空白 · 默认关闭",
+      "color": "#514260",
+      "bgcolor": "#211b2c",
+      "order": 24
+    },
+    {
+      "id": 604,
+      "type": "VacationStudioLora",
+      "pos": [
+        1420,
+        4150
+      ],
+      "size": [
+        350,
+        190
+      ],
+      "flags": {},
+      "mode": 2,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 5
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            6,
+            7,
+            8,
+            9
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VacationStudioLora",
+        "studioRole": "lora5",
+        "studioFamily": "video"
+      },
+      "widgets_values": [
+        false,
+        "",
+        1,
+        "普通",
+        false
+      ],
+      "title": "LoRA 5｜空白 · 默认关闭",
+      "color": "#514260",
+      "bgcolor": "#211b2c",
+      "order": 25
+    },
+    {
+      "id": 700,
+      "type": "MarkdownNote",
+      "pos": [
+        0,
+        6150
+      ],
+      "size": [
+        1660,
+        240
+      ],
+      "flags": {},
+      "order": 26,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "properties": {
+        "Node name for S&R": "MarkdownNote"
+      },
+      "title": "图影工作台 V1 使用说明｜成叔 Vacation",
+      "widgets_values": [
+        "成叔Vacation 图影工作台 V1\nImage 2.1抽卡 → 选图放入H3参考位 → 低清预览 / 原生高清。两种提示词独立，视频保留4图与5空LoRA，不含二采。\n生成阶段独立切换，只运行当前阶段所需引擎。图像和视频可排队，执行进度见ComfyUI原生队列。\n配套插件文件夹放入custom_nodes，重启后台后导入此JSON。模型不随包附带。使用说明见插件内README.md。"
+      ]
+    },
+    {
+      "id": 936,
+      "type": "MiniMaxH3ReferenceToVideo",
+      "pos": [
+        0,
+        5330
+      ],
+      "size": [
+        420,
+        440
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 27,
+      "mode": 2,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 11
+        },
+        {
+          "name": "vae",
+          "shape": 7,
+          "type": "VAE",
+          "link": 13
+        },
+        {
+          "name": "audio_vae",
+          "shape": 7,
+          "type": "VAE",
+          "link": 15
+        },
+        {
+          "label": "ref_image_0",
+          "name": "ref_images.ref_image_0",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 19
+        },
+        {
+          "name": "ref_images.ref_image_1",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "ref_images.ref_image_2",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "prompt",
+          "type": "STRING",
+          "widget": {
+            "name": "prompt"
+          },
+          "link": 17
+        },
+        {
+          "name": "width",
+          "type": "INT",
+          "widget": {
+            "name": "width"
+          },
+          "link": 46
+        },
+        {
+          "name": "height",
+          "type": "INT",
+          "widget": {
+            "name": "height"
+          },
+          "link": 48
+        },
+        {
+          "name": "length",
+          "type": "INT",
+          "widget": {
+            "name": "length"
+          },
+          "link": 50
+        },
+        {
+          "name": "ref_images.ref_image_3",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "links": [
+            21
+          ]
+        },
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            31
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "MiniMaxH3ReferenceToVideo",
+        "studioRole": "native_condition",
+        "studioStage": "native"
+      },
+      "widgets_values": [
+        "",
+        1344,
+        768,
+        124,
+        "match"
+      ],
+      "title": "原生高清 · 多图参考条件｜尺寸由控制台连线输入",
+      "color": "#244458",
+      "bgcolor": "#182630"
+    },
+    {
+      "id": 929,
+      "type": "RandomNoise",
+      "pos": [
+        460,
+        5330
+      ],
+      "size": [
+        400,
+        100
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 28,
+      "mode": 2,
+      "inputs": [
+        {
+          "name": "noise_seed",
+          "type": "INT",
+          "widget": {
+            "name": "noise_seed"
+          },
+          "link": 52
+        }
+      ],
+      "outputs": [
+        {
+          "name": "NOISE",
+          "type": "NOISE",
+          "links": [
+            23
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "RandomNoise",
+        "studioRole": "native_seed",
+        "studioStage": "native"
+      },
+      "widgets_values": [
+        1086852921214826,
+        "fixed"
+      ],
+      "title": "原生高清 · 共用种子｜由工作台控制",
+      "color": "#244458",
+      "bgcolor": "#182630"
+    },
+    {
+      "id": 926,
+      "type": "BasicGuider",
+      "pos": [
+        460,
+        5490
+      ],
+      "size": [
+        400,
+        100
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 29,
+      "mode": 2,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 7
+        },
+        {
+          "name": "conditioning",
+          "type": "CONDITIONING",
+          "link": 21
+        }
+      ],
+      "outputs": [
+        {
+          "name": "GUIDER",
+          "type": "GUIDER",
+          "links": [
+            25
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "BasicGuider",
+        "studioStage": "native"
+      },
+      "color": "#244458",
+      "bgcolor": "#182630",
+      "title": "原生高清 · BasicGuider"
+    },
+    {
+      "id": 924,
+      "type": "BasicScheduler",
+      "pos": [
+        800,
+        5330
+      ],
+      "size": [
+        400,
+        150
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 30,
+      "mode": 2,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 9
+        }
+      ],
+      "outputs": [
+        {
+          "name": "SIGMAS",
+          "type": "SIGMAS",
+          "links": [
+            29
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "BasicScheduler",
+        "studioRole": "native_schedule",
+        "studioStage": "native"
+      },
+      "widgets_values": [
+        "simple",
+        20,
+        1
+      ],
+      "color": "#244458",
+      "bgcolor": "#182630",
+      "title": "原生高清 · BasicScheduler"
+    },
+    {
+      "id": 923,
+      "type": "KSamplerSelect",
+      "pos": [
+        800,
+        5520
+      ],
+      "size": [
+        400,
+        80
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 31,
+      "mode": 2,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "SAMPLER",
+          "type": "SAMPLER",
+          "links": [
+            27
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "KSamplerSelect",
+        "studioRole": "native_sampler",
+        "studioStage": "native"
+      },
+      "widgets_values": [
+        "res_multistep"
+      ],
+      "color": "#244458",
+      "bgcolor": "#182630",
+      "title": "原生高清 · KSamplerSelect"
+    },
+    {
+      "id": 925,
+      "type": "SamplerCustomAdvanced",
+      "pos": [
+        1120,
+        5330
+      ],
+      "size": [
+        400,
+        200
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 32,
+      "mode": 2,
+      "inputs": [
+        {
+          "name": "noise",
+          "type": "NOISE",
+          "link": 23
+        },
+        {
+          "name": "guider",
+          "type": "GUIDER",
+          "link": 25
+        },
+        {
+          "name": "sampler",
+          "type": "SAMPLER",
+          "link": 27
+        },
+        {
+          "name": "sigmas",
+          "type": "SIGMAS",
+          "link": 29
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 31
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output",
+          "type": "LATENT",
+          "links": [
+            33,
+            37
+          ]
+        },
+        {
+          "name": "denoised_output",
+          "type": "LATENT",
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "SamplerCustomAdvanced",
+        "studioStage": "native"
+      },
+      "color": "#244458",
+      "bgcolor": "#182630",
+      "title": "原生高清 · SamplerCustomAdvanced"
+    },
+    {
+      "id": 1020,
+      "type": "VAEDecode",
+      "title": "原生高清 · 原生视频解码",
+      "pos": [
+        1470,
+        5330
+      ],
+      "size": [
+        400,
+        210
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 33,
+      "mode": 2,
+      "inputs": [
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": 33
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 35
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            41
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VAEDecode",
+        "studioStage": "native"
+      },
+      "widgets_values": [],
+      "color": "#244458",
+      "bgcolor": "#182630"
+    },
+    {
+      "id": 921,
+      "type": "VAEDecodeAudio",
+      "pos": [
+        1470,
+        5560
+      ],
+      "size": [
+        400,
+        100
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 34,
+      "mode": 2,
+      "inputs": [
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": 37
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 39
+        }
+      ],
+      "outputs": [
+        {
+          "name": "AUDIO",
+          "type": "AUDIO",
+          "links": [
+            43
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VAEDecodeAudio",
+        "studioStage": "native"
+      },
+      "color": "#244458",
+      "bgcolor": "#182630",
+      "title": "原生高清 · VAEDecodeAudio"
+    },
+    {
+      "id": 930,
+      "type": "CreateVideo",
+      "pos": [
+        1470,
+        5730
+      ],
+      "size": [
+        400,
+        200
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 35,
+      "mode": 2,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 41
+        },
+        {
+          "name": "audio",
+          "shape": 7,
+          "type": "AUDIO",
+          "link": 43
+        }
+      ],
+      "outputs": [
+        {
+          "name": "VIDEO",
+          "type": "VIDEO",
+          "links": [
+            53
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "CreateVideo",
+        "studioStage": "native"
+      },
+      "widgets_values": [
+        24,
+        8,
+        "sRGB",
+        "auto",
+        "none"
+      ],
+      "color": "#244458",
+      "bgcolor": "#182630",
+      "title": "原生高清 · CreateVideo"
+    },
+    {
+      "id": 2451,
+      "type": "UNETLoader",
+      "pos": [
+        0,
+        1700
+      ],
+      "size": [
+        510,
+        90
+      ],
+      "flags": {},
+      "order": 36,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "localized_name": "模型",
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            60
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "UNETLoader",
+        "studioRole": "image_model",
+        "studioStage": "image"
+      },
+      "widgets_values": [
+        "qwen_image_2.1_int8_convrot.safetensors",
+        "default"
+      ],
+      "title": "Image 2.1 主模型"
+    },
+    {
+      "id": 2452,
+      "type": "TextEncodeQwenImage21",
+      "pos": [
+        0,
+        1930
+      ],
+      "size": [
+        530,
+        680
+      ],
+      "flags": {},
+      "order": 37,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "clip",
+          "name": "clip",
+          "type": "CLIP",
+          "link": 54
+        },
+        {
+          "localized_name": "image_1",
+          "name": "images.image_1",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "localized_name": "vae",
+          "name": "vae",
+          "shape": 7,
+          "type": "VAE",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "positive",
+          "name": "positive",
+          "type": "CONDITIONING",
+          "links": [
+            57
+          ]
+        },
+        {
+          "localized_name": "negative",
+          "name": "negative",
+          "type": "CONDITIONING",
+          "links": [
+            59
+          ]
+        },
+        {
+          "localized_name": "latent",
+          "name": "latent",
+          "type": "LATENT",
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "TextEncodeQwenImage21",
+        "studioRole": "image_text",
+        "studioStage": "image"
+      },
+      "widgets_values": [
+        "",
+        "",
+        1024
+      ],
+      "title": "图片提示词｜与工作台同步"
+    },
+    {
+      "id": 2453,
+      "type": "CLIPLoader",
+      "pos": [
+        480,
+        1700
+      ],
+      "size": [
+        510,
+        120
+      ],
+      "flags": {},
+      "order": 38,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "localized_name": "CLIP",
+          "name": "CLIP",
+          "type": "CLIP",
+          "links": [
+            54
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "CLIPLoader",
+        "studioRole": "image_clip",
+        "studioStage": "image"
+      },
+      "widgets_values": [
+        "qwen3vl_8b_int8_convrot.safetensors",
+        "qwen_image",
+        "default"
+      ],
+      "title": "Image 2.1 文本编码器"
+    },
+    {
+      "id": 2454,
+      "type": "VAELoader",
+      "pos": [
+        980,
+        1700
+      ],
+      "size": [
+        510,
+        70
+      ],
+      "flags": {},
+      "order": 39,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "localized_name": "VAE",
+          "name": "VAE",
+          "type": "VAE",
+          "links": [
+            55
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VAELoader",
+        "studioRole": "image_vae",
+        "studioStage": "image"
+      },
+      "widgets_values": [
+        "qwen_image_2.1_vae_bf16.safetensors"
+      ],
+      "title": "Image 2.1 VAE"
+    },
+    {
+      "id": 2456,
+      "type": "EmptyLatentImage",
+      "pos": [
+        580,
+        1930
+      ],
+      "size": [
+        300,
+        120
+      ],
+      "flags": {},
+      "order": 40,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "localized_name": "Latent",
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            58
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "EmptyLatentImage",
+        "studioRole": "image_latent",
+        "studioStage": "image"
+      },
+      "widgets_values": [
+        1344,
+        768,
+        1
+      ],
+      "title": "抽卡尺寸与数量"
+    },
+    {
+      "id": 2457,
+      "type": "VAEDecode",
+      "pos": [
+        1330,
+        1930
+      ],
+      "size": [
+        230,
+        60
+      ],
+      "flags": {},
+      "order": 41,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "Latent",
+          "name": "samples",
+          "type": "LATENT",
+          "link": 56
+        },
+        {
+          "localized_name": "vae",
+          "name": "vae",
+          "type": "VAE",
+          "link": 55
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "图像",
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            61
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VAEDecode",
+        "studioRole": "image_decode",
+        "studioStage": "image"
+      },
+      "title": "图片解码"
+    },
+    {
+      "id": 2458,
+      "type": "KSampler",
+      "pos": [
+        950,
+        1930
+      ],
+      "size": [
+        270,
+        270
+      ],
+      "flags": {},
+      "order": 42,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "模型",
+          "name": "model",
+          "type": "MODEL",
+          "link": 60
+        },
+        {
+          "localized_name": "正面条件",
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 57
+        },
+        {
+          "localized_name": "负面条件",
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 59
+        },
+        {
+          "localized_name": "Latent图像",
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 58
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "Latent",
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            56
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "KSampler",
+        "studioRole": "image_sampler",
+        "studioStage": "image"
+      },
+      "widgets_values": [
+        42,
+        "fixed",
+        25,
+        1,
+        "euler",
+        "simple",
+        1
+      ],
+      "title": "Image 2.1 原生采样"
+    },
+    {
+      "id": 2461,
+      "type": "VacationStudioSaveImage",
+      "pos": [
+        1370,
+        0
+      ],
+      "size": [
+        520,
+        440
+      ],
+      "flags": {},
+      "order": 43,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 61
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "Node name for S&R": "VacationStudioSaveImage",
+        "studioRole": "image_save",
+        "studioStage": "image"
+      },
+      "title": "① Image 2.1 候选图输出",
+      "widgets_values": [
+        "VacationStudio/cards",
+        ""
+      ]
+    }
+  ],
+  "links": [
+    [
+      1,
+      127,
+      0,
+      600,
+      0,
+      "MODEL"
+    ],
+    [
+      2,
+      600,
+      0,
+      601,
+      0,
+      "MODEL"
+    ],
+    [
+      3,
+      601,
+      0,
+      602,
+      0,
+      "MODEL"
+    ],
+    [
+      4,
+      602,
+      0,
+      603,
+      0,
+      "MODEL"
+    ],
+    [
+      5,
+      603,
+      0,
+      604,
+      0,
+      "MODEL"
+    ],
+    [
+      6,
+      604,
+      0,
+      126,
+      0,
+      "MODEL"
+    ],
+    [
+      7,
+      604,
+      0,
+      926,
+      0,
+      "MODEL"
+    ],
+    [
+      8,
+      604,
+      0,
+      124,
+      0,
+      "MODEL"
+    ],
+    [
+      9,
+      604,
+      0,
+      924,
+      0,
+      "MODEL"
+    ],
+    [
+      10,
+      128,
+      0,
+      136,
+      0,
+      "CLIP"
+    ],
+    [
+      11,
+      128,
+      0,
+      936,
+      0,
+      "CLIP"
+    ],
+    [
+      12,
+      119,
+      0,
+      136,
+      1,
+      "VAE"
+    ],
+    [
+      13,
+      119,
+      0,
+      936,
+      1,
+      "VAE"
+    ],
+    [
+      14,
+      120,
+      0,
+      136,
+      2,
+      "VAE"
+    ],
+    [
+      15,
+      120,
+      0,
+      936,
+      2,
+      "VAE"
+    ],
+    [
+      16,
+      138,
+      0,
+      136,
+      6,
+      "STRING"
+    ],
+    [
+      17,
+      138,
+      0,
+      936,
+      6,
+      "STRING"
+    ],
+    [
+      18,
+      137,
+      0,
+      136,
+      3,
+      "IMAGE"
+    ],
+    [
+      19,
+      137,
+      0,
+      936,
+      3,
+      "IMAGE"
+    ],
+    [
+      20,
+      136,
+      0,
+      126,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      21,
+      936,
+      0,
+      926,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      22,
+      129,
+      0,
+      125,
+      0,
+      "NOISE"
+    ],
+    [
+      23,
+      929,
+      0,
+      925,
+      0,
+      "NOISE"
+    ],
+    [
+      24,
+      126,
+      0,
+      125,
+      1,
+      "GUIDER"
+    ],
+    [
+      25,
+      926,
+      0,
+      925,
+      1,
+      "GUIDER"
+    ],
+    [
+      26,
+      123,
+      0,
+      125,
+      2,
+      "SAMPLER"
+    ],
+    [
+      27,
+      923,
+      0,
+      925,
+      2,
+      "SAMPLER"
+    ],
+    [
+      28,
+      124,
+      0,
+      125,
+      3,
+      "SIGMAS"
+    ],
+    [
+      29,
+      924,
+      0,
+      925,
+      3,
+      "SIGMAS"
+    ],
+    [
+      30,
+      136,
+      1,
+      125,
+      4,
+      "LATENT"
+    ],
+    [
+      31,
+      936,
+      1,
+      925,
+      4,
+      "LATENT"
+    ],
+    [
+      32,
+      125,
+      0,
+      220,
+      0,
+      "LATENT"
+    ],
+    [
+      33,
+      925,
+      0,
+      1020,
+      0,
+      "LATENT"
+    ],
+    [
+      34,
+      119,
+      0,
+      220,
+      1,
+      "VAE"
+    ],
+    [
+      35,
+      119,
+      0,
+      1020,
+      1,
+      "VAE"
+    ],
+    [
+      36,
+      125,
+      0,
+      121,
+      0,
+      "LATENT"
+    ],
+    [
+      37,
+      925,
+      0,
+      921,
+      0,
+      "LATENT"
+    ],
+    [
+      38,
+      120,
+      0,
+      121,
+      1,
+      "VAE"
+    ],
+    [
+      39,
+      120,
+      0,
+      921,
+      1,
+      "VAE"
+    ],
+    [
+      40,
+      220,
+      0,
+      130,
+      0,
+      "IMAGE"
+    ],
+    [
+      41,
+      1020,
+      0,
+      930,
+      0,
+      "IMAGE"
+    ],
+    [
+      42,
+      121,
+      0,
+      130,
+      1,
+      "AUDIO"
+    ],
+    [
+      43,
+      921,
+      0,
+      930,
+      1,
+      "AUDIO"
+    ],
+    [
+      44,
+      130,
+      0,
+      92,
+      0,
+      "VIDEO"
+    ],
+    [
+      45,
+      1,
+      0,
+      136,
+      7,
+      "INT"
+    ],
+    [
+      46,
+      1,
+      4,
+      936,
+      7,
+      "INT"
+    ],
+    [
+      47,
+      1,
+      1,
+      136,
+      8,
+      "INT"
+    ],
+    [
+      48,
+      1,
+      5,
+      936,
+      8,
+      "INT"
+    ],
+    [
+      49,
+      1,
+      2,
+      136,
+      9,
+      "INT"
+    ],
+    [
+      50,
+      1,
+      6,
+      936,
+      9,
+      "INT"
+    ],
+    [
+      51,
+      1,
+      3,
+      129,
+      0,
+      "INT"
+    ],
+    [
+      52,
+      1,
+      7,
+      929,
+      0,
+      "INT"
+    ],
+    [
+      53,
+      930,
+      0,
+      509,
+      0,
+      "VIDEO"
+    ],
+    [
+      54,
+      2453,
+      0,
+      2452,
+      0,
+      "CLIP"
+    ],
+    [
+      55,
+      2454,
+      0,
+      2457,
+      1,
+      "VAE"
+    ],
+    [
+      56,
+      2458,
+      0,
+      2457,
+      0,
+      "LATENT"
+    ],
+    [
+      57,
+      2452,
+      0,
+      2458,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      58,
+      2456,
+      0,
+      2458,
+      3,
+      "LATENT"
+    ],
+    [
+      59,
+      2452,
+      1,
+      2458,
+      2,
+      "CONDITIONING"
+    ],
+    [
+      60,
+      2451,
+      0,
+      2458,
+      0,
+      "MODEL"
+    ],
+    [
+      61,
+      2457,
+      0,
+      2461,
+      0,
+      "IMAGE"
+    ]
+  ],
+  "groups": [
+    {
+      "id": 1,
+      "title": "成叔Vacation｜日常操作与3个输出",
+      "bounding": [
+        -40,
+        -75,
+        1990,
+        1690
+      ],
+      "color": "#356b82",
+      "font_size": 26,
+      "flags": {}
+    },
+    {
+      "id": 2,
+      "title": "Image 2.1｜原生抽卡引擎",
+      "bounding": [
+        -40,
+        1640,
+        1900,
+        790
+      ],
+      "color": "#836849",
+      "font_size": 24,
+      "flags": {}
+    },
+    {
+      "id": 3,
+      "title": "H3｜4图与视频提示词",
+      "bounding": [
+        -40,
+        2440,
+        1840,
+        820
+      ],
+      "color": "#396c5d",
+      "font_size": 24,
+      "flags": {}
+    },
+    {
+      "id": 5,
+      "title": "模型与5个LoRA｜与工作台同步",
+      "bounding": [
+        -30,
+        3850,
+        1840,
+        530
+      ],
+      "color": "#665583",
+      "font_size": 24,
+      "flags": {}
+    },
+    {
+      "id": 6,
+      "title": "预览引擎｜V7低清预览",
+      "bounding": [
+        -30,
+        4410,
+        1840,
+        690
+      ],
+      "color": "#356b82",
+      "font_size": 24,
+      "flags": {}
+    },
+    {
+      "id": 7,
+      "title": "原生引擎｜V7原生高清",
+      "bounding": [
+        -30,
+        5260,
+        1840,
+        690
+      ],
+      "color": "#396c5d",
+      "font_size": 24,
+      "flags": {}
+    }
+  ],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.62,
+      "offset": [
+        65,
+        100
+      ]
+    },
+    "vacationVersion": "Image21-H3-Studio-1.0.0"
+  },
+  "version": 0.4
+}
